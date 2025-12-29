@@ -26,7 +26,7 @@ class Articles(models.Model):
     created_at=models.DateTimeField(auto_now_add=True)
     updated_at=models.DateTimeField(auto_now=True)
     image=models.ImageField(upload_to='contentcanvas/media')
-    status=models.CharField(choices=Status_choices)
+    status=models.CharField(choices=Status_choices,max_length=1000)
     is_treanding=models.BooleanField(default=False)
 
 

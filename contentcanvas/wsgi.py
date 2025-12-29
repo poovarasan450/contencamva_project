@@ -14,3 +14,9 @@ from django.core.wsgi import get_wsgi_application
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'contentcanvas.settings')
 
 application = get_wsgi_application()
+
+
+
+
+# asgiref==3.8.1
+# Django==5.1.4
