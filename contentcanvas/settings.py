@@ -124,6 +124,7 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 STATIC_ROOT = BASE_DIR/'static files'
+STATIC_ROOT = BASE_DIR/'static files'
 STATICFILES_DIRS=[
     'static'
 ]
